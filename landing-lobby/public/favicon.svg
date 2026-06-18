@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title>NAI Monogram</title>
+  <desc>Bold NAI letters on dark background with cyan ring</desc>
+  <defs>
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" />
+      <stop offset="100%" stop-color="#0a1528" />
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#050711" />
+  <circle cx="60" cy="60" r="56" fill="none" stroke="url(#ring)" stroke-width="4" />
+  <text x="50%" y="58%" text-anchor="middle" fill="#f5f5f5" font-family="'Rajdhani', 'Inter', sans-serif" font-size="46" font-weight="700" letter-spacing="4">NAI</text>
+</svg>
